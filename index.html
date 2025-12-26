@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Barbearia Navalha | Entre Comum Saia Navalha</title>
+
+<link rel="icon" type="image/png" href="navalha.png">
+<link rel="apple-touch-icon" href="navalha.png">
+
+<style>
+:root{
+    --preto:#0e0e0e;
+    --cinza:#1c1c1c;
+    --dourado:#cfa44a;
+    --branco:#ffffff;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Arial, sans-serif;
+}
+
+body{
+    background:var(--preto);
+    color:var(--branco);
+}
+
+/* ===== ANIMAÇÕES ===== */
+@keyframes fadeUp {
+    from { opacity:0; transform:translateY(40px); }
+    to { opacity:1; transform:translateY(0); }
+}
+
+@keyframes fadeZoom {
+    from { opacity:0; transform:scale(0.92); }
+    to { opacity:1; transform:scale(1); }
+}
+
+header{ animation:fadeZoom 1.2s ease forwards; }
+
+section{
+    opacity:0;
+    animation:fadeUp 1s ease forwards;
+}
+
+section:nth-of-type(1){ animation-delay:0.3s; }
+section:nth-of-type(2){ animation-delay:0.6s; }
+section:nth-of-type(3){ animation-delay:0.9s; }
+
+footer{
+    opacity:0;
+    animation:fadeUp 1s ease forwards;
+    animation-delay:1.2s;
+}
+
+/* HEADER */
+header{
+    height:100vh;
+    background:
+        linear-gradient(rgba(0,0,0,0.85),rgba(0,0,0,0.95)),
+        url("https://images.unsplash.com/photo-1517832606299-7ae9b720a186") center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.logo{
+    width:160px;
+    margin-bottom:25px;
+    filter:drop-shadow(0 0 25px rgba(207,164,74,0.45));
+}
+
+header h1{
+    font-size:3rem;
+    letter-spacing:4px;
+    color:var(--dourado);
+}
+
+header p{
+    margin:20px 0;
+    color:#ccc;
+}
+
+/* BOTÕES */
+header a,
+.btn-contato{
+    background:var(--dourado);
+    color:#000;
+    padding:15px 35px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:bold;
+    display:inline-block;
+    transition:0.3s;
+}
+
+header a:hover,
+.btn-contato:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 35px rgba(207,164,74,0.6);
+}
+
+/* SEÇÕES */
+section{
+    padding:70px 20px;
+    max-width:1100px;
+    margin:auto;
+}
+
+section h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:var(--dourado);
+}
+
+/* SOBRE */
+.sobre-box{
+    background:var(--cinza);
+    padding:45px;
+    border-radius:18px;
+    border:1px solid #2a2a2a;
+    text-align:center;
+}
+
+.sobre-box p{
+    color:#ccc;
+    font-size:1.05rem;
+    line-height:1.8;
+}
+
+/* TABELA DE SERVIÇOS */
+.tabela-precos{
+    max-width:900px;
+    margin:auto;
+    border-radius:15px;
+    overflow:hidden;
+    border:1px solid #2a2a2a;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:var(--cinza);
+}
+
+th, td{
+    padding:18px;
+}
+
+th{
+    background:#111;
+    color:var(--dourado);
+}
+
+tr{
+    border-bottom:1px solid #2a2a2a;
+}
+
+td span{
+    color:var(--dourado);
+    font-weight:bold;
+}
+
+.corte-img{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:12px;
+    border:2px solid var(--dourado);
+}
+
+/* CONTATO COMPLETO */
+.contato{text-align:center;}
+
+.contato-box{
+    max-width:520px;
+    margin:auto;
+    background:var(--cinza);
+    padding:40px;
+    border-radius:18px;
+    text-align:left;
+}
+
+.info{
+    color:#ccc;
+    margin:12px 0;
+    font-size:1rem;
+}
+
+.info span{
+    color:var(--dourado);
+    font-weight:bold;
+}
+
+.redes{
+    margin-top:25px;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.redes a{
+    background:#111;
+    color:#fff;
+    padding:15px;
+    border-radius:40px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+    text-align:center;
+}
+
+.redes a:hover{
+    background:var(--dourado);
+    color:#000;
+}
+
+/* WHATSAPP FLUTUANTE */
+.whatsapp-float{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:#fff;
+    padding:15px 22px;
+    border-radius:50px;
+    font-weight:bold;
+    text-decoration:none;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    z-index:999;
+    transition:0.3s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.08);
+}
+
+/* FOOTER */
+footer{
+    background:#000;
+    padding:25px;
+    text-align:center;
+    color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div>
+<img src="navalha.png" class="logo">
+<h1>BARBEARIA NAVALHA</h1>
+<p>Estilo • Atitude • Para Homens de Verdade</p>
+<a href="https://wa.me/5581991394722" target="_blank">Agendar Horário</a>
+</div>
+</header>
+
+<section>
+<h2>Sobre a Barbearia</h2>
+<div class="sobre-box">
+<p>
+A <strong>Barbearia Navalha</strong> nasceu para homens que valorizam estilo, atitude e tradição.
+Entre comum e saia Navalha.
+</p>
+</div>
+</section>
+
+<section>
+<h2>Tabela de Preços</h2>
+<div class="tabela-precos">
+<table>
+<tr><th>Foto</th><th>Serviço</th><th>Valor</th></tr>
+
+<tr><td><img class="corte-img" src="cabelotop.jpg"></td><td>Corte Masculino</td><td><span>R$ 20,00</span></td></tr>
+<tr><td><img class="corte-img" src="barba.jfif"></td><td>Barba na Navalha</td><td><span>R$ 15,00</span></td></tr>
+<tr><td><img class="corte-img" src="completo.jpg"></td><td>Corte + Barba</td><td><span>R$ 30,00</span></td></tr>
+<tr><td><img class="corte-img" src="sobrancelha.webp"></td><td>Sobrancelha</td><td><span>R$ 10,00</span></td></tr>
+<tr><td><img class="corte-img" src="criança.jpg"></td><td>Corte Infantil</td><td><span>R$ 15,00</span></td></tr>
+<tr><td><img class="corte-img" src="pigmentação.webp"></td><td>Pigmentação Capilar</td><td><span>R$ 25,00</span></td></tr>
+<tr><td><img class="corte-img" src="relaxamento.jfif"></td><td>Relaxamento</td><td><span>R$ 30,00</span></td></tr>
+<tr><td><img class="corte-img" src="luzes.jfif"></td><td>Luzes Masculinas</td><td><span>R$ 40,00</span></td></tr>
+
+</table>
+</div>
+</section>
+
+<section class="contato">
+<h2>Contato</h2>
+<div class="contato-box">
+<p class="info">📍 <span>Endereço:</span> Avenida Nossa Senhora Da Piedade, nº 245 – Cajueiro Seco</p>
+<p class="info">⏰ <span>Horário:</span> Ter a Sáb • 09h às 20h</p>
+<p class="info">📞 <span>Telefone:</span> (81) 99139-4722</p>
+
+<div class="redes">
+<a href="https://wa.me/5581991394722" target="_blank">📲 WhatsApp</a>
+<a href="https://instagram.com/iago.carlos_s" target="_blank">📸 Instagram</a>
+</div>
+</div>
+</section>
+
+<footer>
+© 2025 Barbearia Navalha • Entre Comum Saia Navalha.
+</footer>
+
+<!-- BOTÃO WHATSAPP FLUTUANTE -->
+<a class="whatsapp-float" href="https://wa.me/5581991394722" target="_blank">
+💬 WhatsApp
+</a>
+
+</body>
+</html>
